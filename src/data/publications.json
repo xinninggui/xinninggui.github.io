@@ -1,5 +1,75 @@
 [
   {
+    "id": "C52",
+    "type": "conference",
+    "year": 2027,
+    "short": "CHI 2027",
+    "title": "Co-Designing Children’s Online Safety on Social Video Platforms: Multi-Stakeholder Governance and Safety by Infrastructure Design",
+    "authors": [
+      "Zinan Zhang",
+      "Elena Koung",
+      "Qiurong Song",
+      "Kexin Chen",
+      "Yunhan Liu",
+      "Renkai Ma",
+      "Yuhan Luo",
+      "Yao Li",
+      "Xinning Gui",
+      "Yubo Kou"
+    ],
+    "advisees": [
+      "Qiurong Song",
+      "Yunhan Liu"
+    ],
+    "venue": "Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems (CHI 2027)",
+    "details": "Accepted",
+    "doi": null,
+    "url": null,
+    "award": null
+  },
+  {
+    "id": "C51",
+    "type": "conference",
+    "year": 2027,
+    "short": "CHI 2027",
+    "title": "Managing a Moving Target: Parental Safety Practices on User-Generated Game Platforms",
+    "authors": [
+      "Qiurong Song",
+      "Zinan Zhang",
+      "Xinning Gui",
+      "Yubo Kou"
+    ],
+    "advisees": [
+      "Qiurong Song"
+    ],
+    "venue": "Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems (CHI 2027)",
+    "details": "Accepted",
+    "doi": null,
+    "url": null,
+    "award": null
+  },
+  {
+    "id": "C50",
+    "type": "conference",
+    "year": 2027,
+    "short": "CHI 2027",
+    "title": "Investigating AI Behaviors and User Interpretation in Romantic Interactions",
+    "authors": [
+      "Xi Zheng",
+      "Yulin Jin",
+      "Yao Li",
+      "Xinning Gui",
+      "Xiaojuan Ma",
+      "Yuhan Luo"
+    ],
+    "advisees": [],
+    "venue": "Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems (CHI 2027)",
+    "details": "Accepted",
+    "doi": null,
+    "url": null,
+    "award": null
+  },
+  {
     "id": "C49",
     "type": "conference",
     "year": 2026,
